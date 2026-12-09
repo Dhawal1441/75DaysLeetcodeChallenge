@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/Dhawal1441/75DaysLeetcodeChallenge/tree/master/0015-3sum) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Dhawal1441/75DaysLeetcodeChallenge/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/Dhawal1441/75DaysLeetcodeChallenge/tree/master/0035-search-insert-position) |
+| [0053-maximum-subarray](https://github.com/Dhawal1441/75DaysLeetcodeChallenge/tree/master/0053-maximum-subarray) |
 | [0088-merge-sorted-array](https://github.com/Dhawal1441/75DaysLeetcodeChallenge/tree/master/0088-merge-sorted-array) |
 | [0119-pascals-triangle-ii](https://github.com/Dhawal1441/75DaysLeetcodeChallenge/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Dhawal1441/75DaysLeetcodeChallenge/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -129,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Dhawal1441/75DaysLeetcodeChallenge/tree/master/0005-longest-palindromic-substring) |
+| [0053-maximum-subarray](https://github.com/Dhawal1441/75DaysLeetcodeChallenge/tree/master/0053-maximum-subarray) |
 | [0119-pascals-triangle-ii](https://github.com/Dhawal1441/75DaysLeetcodeChallenge/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Dhawal1441/75DaysLeetcodeChallenge/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0486-predict-the-winner](https://github.com/Dhawal1441/75DaysLeetcodeChallenge/tree/master/0486-predict-the-winner) |
@@ -177,4 +179,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Dhawal1441/75DaysLeetcodeChallenge/tree/master/0020-valid-parentheses) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/Dhawal1441/75DaysLeetcodeChallenge/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
