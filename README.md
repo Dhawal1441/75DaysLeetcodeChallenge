@@ -97,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/Dhawal1441/75DaysLeetcodeChallenge/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/Dhawal1441/75DaysLeetcodeChallenge/tree/master/0125-valid-palindrome) |
 | [0214-shortest-palindrome](https://github.com/Dhawal1441/75DaysLeetcodeChallenge/tree/master/0214-shortest-palindrome) |
+| [1844-replace-all-digits-with-characters](https://github.com/Dhawal1441/75DaysLeetcodeChallenge/tree/master/1844-replace-all-digits-with-characters) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Dhawal1441/75DaysLeetcodeChallenge/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Dhawal1441/75DaysLeetcodeChallenge/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Dhawal1441/75DaysLeetcodeChallenge/tree/master/3517-smallest-palindromic-rearrangement-i) |
