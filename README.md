@@ -130,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Dhawal1441/75DaysLeetcodeChallenge/tree/master/0001-two-sum) |
+| [0141-linked-list-cycle](https://github.com/Dhawal1441/75DaysLeetcodeChallenge/tree/master/0141-linked-list-cycle) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Dhawal1441/75DaysLeetcodeChallenge/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Dhawal1441/75DaysLeetcodeChallenge/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Dhawal1441/75DaysLeetcodeChallenge/tree/master/3718-smallest-missing-multiple-of-k) |
@@ -177,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Dhawal1441/75DaysLeetcodeChallenge/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0088-merge-sorted-array](https://github.com/Dhawal1441/75DaysLeetcodeChallenge/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/Dhawal1441/75DaysLeetcodeChallenge/tree/master/0125-valid-palindrome) |
+| [0141-linked-list-cycle](https://github.com/Dhawal1441/75DaysLeetcodeChallenge/tree/master/0141-linked-list-cycle) |
 | [0283-move-zeroes](https://github.com/Dhawal1441/75DaysLeetcodeChallenge/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/Dhawal1441/75DaysLeetcodeChallenge/tree/master/0344-reverse-string) |
 ## Manacher
@@ -199,4 +201,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/Dhawal1441/75DaysLeetcodeChallenge/tree/master/0021-merge-two-sorted-lists) |
+| [0141-linked-list-cycle](https://github.com/Dhawal1441/75DaysLeetcodeChallenge/tree/master/0141-linked-list-cycle) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0141-linked-list-cycle](https://github.com/Dhawal1441/75DaysLeetcodeChallenge/tree/master/0141-linked-list-cycle) |
 <!---LeetCode Topics End-->
