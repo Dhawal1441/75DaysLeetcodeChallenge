@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0628-maximum-product-of-three-numbers](https://github.com/Dhawal1441/75DaysLeetcodeChallenge/tree/master/0628-maximum-product-of-three-numbers) |
 | [0877-stone-game](https://github.com/Dhawal1441/75DaysLeetcodeChallenge/tree/master/0877-stone-game) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Dhawal1441/75DaysLeetcodeChallenge/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Dhawal1441/75DaysLeetcodeChallenge/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Dhawal1441/75DaysLeetcodeChallenge/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Dhawal1441/75DaysLeetcodeChallenge/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Dhawal1441/75DaysLeetcodeChallenge/tree/master/3718-smallest-missing-multiple-of-k) |
@@ -99,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0214-shortest-palindrome](https://github.com/Dhawal1441/75DaysLeetcodeChallenge/tree/master/0214-shortest-palindrome) |
 | [0344-reverse-string](https://github.com/Dhawal1441/75DaysLeetcodeChallenge/tree/master/0344-reverse-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/Dhawal1441/75DaysLeetcodeChallenge/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Dhawal1441/75DaysLeetcodeChallenge/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Dhawal1441/75DaysLeetcodeChallenge/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Dhawal1441/75DaysLeetcodeChallenge/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Dhawal1441/75DaysLeetcodeChallenge/tree/master/3517-smallest-palindromic-rearrangement-i) |
@@ -182,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/Dhawal1441/75DaysLeetcodeChallenge/tree/master/0141-linked-list-cycle) |
 | [0283-move-zeroes](https://github.com/Dhawal1441/75DaysLeetcodeChallenge/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/Dhawal1441/75DaysLeetcodeChallenge/tree/master/0344-reverse-string) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Dhawal1441/75DaysLeetcodeChallenge/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Manacher
 |  |
 | ------- |
